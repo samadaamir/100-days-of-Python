@@ -9,3 +9,7 @@ a = 1 #integer
 b = 1.5 #float
 c = "Hello" #string
 print(a,b,c)
+print("Type of a is: ",type(a))
+
+dict1 = {"name": "Tree", "age":2, "color":"green"}
+print(dict1)
