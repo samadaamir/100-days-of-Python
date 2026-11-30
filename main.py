@@ -13,3 +13,13 @@ print("Type of a is: ",type(a))
 
 dict1 = {"name": "Tree", "age":2, "color":"green"}
 print(dict1)
+
+f="1"
+e="2"
+print(f+e) #concatenation of strings
+
+#typecaasting
+
+x= "1"
+y="2"
+print(int(x)+int(y)) #typecasting string to integer
