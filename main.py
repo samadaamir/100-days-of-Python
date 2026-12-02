@@ -27,3 +27,13 @@ print(int(x)+int(y)) #typecasting string to integer
 #input from user
 name = input("Enter your name: ")
 print("Hello", name)
+
+#concatination of strings
+a= input("Enter number 1: ")
+b=input("Enter number 2: ")
+print(a+b)
+
+#To perfrom addition of two numbers we need to typecast the input values to integer
+a= input("Enter number 1: ")
+b=input("Enter number 2: ")
+print(int(a)+int(b))
