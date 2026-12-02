@@ -23,3 +23,7 @@ print(f+e) #concatenation of strings
 x= "1"
 y="2"
 print(int(x)+int(y)) #typecasting string to integer
+
+#input from user
+name = input("Enter your name: ")
+print("Hello", name)
