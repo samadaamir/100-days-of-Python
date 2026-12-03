@@ -37,3 +37,8 @@ print(a+b)
 a= input("Enter number 1: ")
 b=input("Enter number 2: ")
 print(int(a)+int(b))
+
+# To perform subtraction of two numbers we need to typecast the input values to integer
+a= input("Enter number 1: ")
+b=input("Enter number 2: ")
+print(int(a)-int(b))
