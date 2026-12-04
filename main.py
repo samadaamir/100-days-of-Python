@@ -42,3 +42,15 @@ print(int(a)+int(b))
 a= input("Enter number 1: ")
 b=input("Enter number 2: ")
 print(int(a)-int(b))
+
+
+#Strings in Python
+name = "Kingsguard"
+print(name)
+print(name[0]) #printing first character of string
+print(name[1]) #printing second character of string
+print(name[2]) #printing third character of string
+print(name[3]) #printing fourth character of string
+#If we don't know the length of string we can use for loop to print each character of string in new line
+for character in name:
+    print(character ) #printing each character of string in new line    
