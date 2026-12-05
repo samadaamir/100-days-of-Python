@@ -54,3 +54,4 @@ print(name[3]) #printing fourth character of string
 #If we don't know the length of string we can use for loop to print each character of string in new line
 for character in name:
     print(character ) #printing each character of string in new line    
+
