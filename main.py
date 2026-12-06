@@ -25,23 +25,23 @@ y="2"
 print(int(x)+int(y)) #typecasting string to integer
 
 #input from user
-name = input("Enter your name: ")
-print("Hello", name)
+# name = input("Enter your name: ")
+# print("Hello", name)
 
 #concatination of strings
-a= input("Enter number 1: ")
-b=input("Enter number 2: ")
-print(a+b)
+# a= input("Enter number 1: ")
+# b=input("Enter number 2: ")
+# print(a+b)
 
 #To perfrom addition of two numbers we need to typecast the input values to integer
-a= input("Enter number 1: ")
-b=input("Enter number 2: ")
-print(int(a)+int(b))
+# a= input("Enter number 1: ")
+# b=input("Enter number 2: ")
+# print(int(a)+int(b))
 
 # To perform subtraction of two numbers we need to typecast the input values to integer
-a= input("Enter number 1: ")
-b=input("Enter number 2: ")
-print(int(a)-int(b))
+# a= input("Enter number 1: ")
+# b=input("Enter number 2: ")
+# print(int(a)-int(b))
 
 
 #Strings in Python
@@ -55,3 +55,6 @@ print(name[3]) #printing fourth character of string
 for character in name:
     print(character ) #printing each character of string in new line    
 
+names = "Hasnat,hasnain"
+print(names[0:6]) #prints from zero index to 5th index (n-1) that is why we use 6 to print till 5th index
+print(len(names)) #prints length of string
