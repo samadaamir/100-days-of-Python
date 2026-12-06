@@ -58,3 +58,11 @@ for character in name:
 names = "Hasnat,hasnain"
 print(names[0:6]) #prints from zero index to 5th index (n-1) that is why we use 6 to print till 5th index
 print(len(names)) #prints length of string
+
+fruit = "banana"
+fruitLen = len(fruit)
+print(fruitLen) #prints length of fruit string
+print(fruit[:6]) #prints from 0 index to 5th index zero will automatiacally be taken if we don't specify it.
+print(fruit[2:]) #prints from 2nd index to end of string
+print(fruit[-1]) #prints last character of string
+print(fruit[-3]) #prints third last character of string
