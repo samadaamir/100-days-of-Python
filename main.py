@@ -66,5 +66,24 @@ print(fruit[:6]) #prints from 0 index to 5th index zero will automatiacally be t
 print(fruit[2:]) #prints from 2nd index to end of string
 print(fruit[-1]) #prints last character of string
 print(fruit[-3]) #prints third last character of string
+
+#Methods in Python
+
 name = "sultan"
 print(name[-3:-1])
+print(len(name)) #prints length of string
+print(name.upper()) #converts string to uppercase
+print(name.lower()) #converts string to lowercase
+
+character = "!!!sultan!!!!!"
+print(character.rstrip("!")) #removes the trailing characters from string but not the leading characters
+
+#replace method replaces the old string with new string
+name = "sultan"
+print(name.replace("sultan","kingsguard")) #replaces sultan with kingsguard
+
+#split method splits the string into list of strings based on the separator provided
+string = "this is a string"
+print(string.split(" ")) #splits the string into list of strings based on space separator
+print(string.capitalize()) #capitalizes the first character of string
+print(string.split("i")) #splits the string into list of strings based on "i" separator
