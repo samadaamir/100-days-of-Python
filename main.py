@@ -66,3 +66,5 @@ print(fruit[:6]) #prints from 0 index to 5th index zero will automatiacally be t
 print(fruit[2:]) #prints from 2nd index to end of string
 print(fruit[-1]) #prints last character of string
 print(fruit[-3]) #prints third last character of string
+name = "sultan"
+print(name[-3:-1])
