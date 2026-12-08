@@ -87,3 +87,4 @@ string = "this is a string"
 print(string.split(" ")) #splits the string into list of strings based on space separator
 print(string.capitalize()) #capitalizes the first character of string
 print(string.split("i")) #splits the string into list of strings based on "i" separator
+print(string.split("s")) #splits the string into list of strings based on "s" separator
