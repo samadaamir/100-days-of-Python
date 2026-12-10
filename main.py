@@ -88,3 +88,15 @@ print(string.split(" ")) #splits the string into list of strings based on space 
 print(string.capitalize()) #capitalizes the first character of string
 print(string.split("i")) #splits the string into list of strings based on "i" separator
 print(string.split("s")) #splits the string into list of strings based on "s" separator
+
+# Center method centers the string based on the width provided
+string = "this is a string"
+print(string.center(50)) #centers the string in a field of width 50
+print(len(string.center(50))) #prints the length of centered string
+#Count method counts the number of occurrences of a substring in a string
+string = "this is a string"
+print(string.count("s")) #counts the number of occurrences of "s" in the string
+
+#Endswith method checks if the string ends with the specified suffix
+string = "this is a string"
+print(string.endswith("g")) #checks if the string ends with "g"
